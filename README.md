@@ -1,6 +1,6 @@
 # Hey, I'm Sunny Kushwaha 👋
 
-### Aspiring Software Engineer | Competitive Programmer | Quantitative Research Enthusiast
+### Software Engineer | Competitive Programmer | Quantitative Research Enthusiast
 
 I'm a second-year B.Tech student at **Newton School of Technology, Pune**, passionate about problem-solving, software development, and exploring the intersection of mathematics, algorithms, and technology.
 
